@@ -1,43 +1,112 @@
 # 45nm Two-Stage CMOS Operational Amplifier
 
 ## Overview
-This project presents the design and simulation of a
-two-stage CMOS operational amplifier using
-Cadence Virtuoso in 45nm technology.
+
+This project presents the design and simulation of a **two-stage CMOS operational amplifier** using **Cadence Virtuoso** in **45nm CMOS technology**. The operational amplifier is designed using a differential input stage followed by a common-source gain stage to achieve high voltage gain and stable operation. The design was verified through DC operating point analysis, AC analysis, transient response, and layout implementation.
 
 ---
 
-## Schematic
+## Design Specifications
 
-<img width="752" height="453" alt="schematics png" src="https://github.com/user-attachments/assets/b6e69df5-1f6f-4637-8a3b-e3da1da9b44f" />
-<img width="752" height="213" alt="dc_operating_points_pmos" src="https://github.com/user-attachments/assets/13654c12-b2b3-49f4-9e7e-ab271d8c09eb" />
-<img width="752" height="375" alt="dc_operating_points_nmos" src="https://github.com/user-attachments/assets/31950a50-7237-403f-af86-3d3f52f3beb3" />
-<img width="752" height="354" alt="combined_dc_op" src="https://github.com/user-attachments/assets/51f0bbcf-48a7-4a0f-8cfe-14ab7a8f6d7e" />
----
-
-## DC Operating Point
-
-All MOSFETs are operating in saturation region.
-
-| MOSFET | Region |
-|---|---|
-| NM1 | Saturation |
-| NM3 | Saturation |
-| NM4 | Saturation |
-| NM0 | Saturation |
-| PM1 | Saturation |
-| PM2 | Saturation |
-| PM5 | Saturation |
+| Parameter | Value |
+|-----------|-------|
+| Technology | 45nm CMOS |
+| Supply Voltage | 1 V |
+| Design Tool | Cadence Virtuoso |
+| Topology | Two-Stage CMOS Operational Amplifier |
 
 ---
 
-## Tools Used
+# Complete Schematic
+
+The complete transistor-level schematic of the two-stage operational amplifier designed in Cadence Virtuoso.
+
+![Complete Schematic](schematics.png.jpg)
+
+---
+
+# DC Operating Point
+
+The DC operating point analysis verifies that all MOS transistors are biased in the **saturation region**, which is essential for proper amplifier operation.
+
+## NMOS Operating Point
+
+The figure below shows the operating point of all NMOS transistors.
+
+![NMOS](dc_operating_points_nmos.jpg)
+
+---
+
+## PMOS Operating Point
+
+The figure below shows the operating point of all PMOS transistors.
+
+![PMOS](dc_operating_points_pmos.jpg)
+
+---
+
+## Combined DC Operating Point
+
+The combined operating point confirms the correct biasing of all transistors in the amplifier.
+
+![Combined DC](combined_dc_op.jpg)
+
+---
+
+# Layout
+
+The layout of the two-stage CMOS operational amplifier was implemented in Cadence Virtuoso using **45nm CMOS technology**.
+
+![Layout](layout.png.jpg)
+
+---
+
+# AC Analysis
+
+The AC analysis was performed to evaluate the voltage gain, bandwidth, and phase characteristics of the amplifier.
+
+### Voltage Gain
+
+(Add your Gain Plot here)
+
+### Phase Response
+
+(Add your Phase Plot here)
+
+---
+
+# Transient Analysis
+
+Transient simulation was performed to verify the time-domain response of the operational amplifier.
+
+![Transient Response](transient.png)
+
+---
+
+# Tools Used
 
 - Cadence Virtuoso
 - 45nm CMOS Technology
+- Analog Design Environment (ADE)
 
 ---
 
-## Author
+# Project Features
 
-Abhishek Pratap Rana
+- Two-stage CMOS operational amplifier
+- Differential input stage
+- Current mirror biasing
+- Active load implementation
+- DC Operating Point Analysis
+- AC Analysis
+- Transient Analysis
+- Layout Design
+
+---
+
+# Author
+
+**Abhishek Pratap Rana**
+
+M.Tech (Research), Electronics and Communication Engineering  
+Indian Institute of Technology (ISM) Dhanbad
