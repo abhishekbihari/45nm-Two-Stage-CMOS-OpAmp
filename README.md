@@ -65,15 +65,23 @@ The layout of the two-stage CMOS operational amplifier was implemented in Cadenc
 
 The AC analysis was performed to evaluate the voltage gain, bandwidth, and phase characteristics of the amplifier.
 
-### Voltage Gain
 
-(Add your Gain Plot here)
+## AC Gain Response
 
-### Phase Response
+The AC gain response of the two-stage CMOS operational amplifier obtained from AC analysis. This plot illustrates the variation of output gain with frequency. It is used to evaluate the amplifier's frequency response, gain characteristics, and bandwidth.
 
-(Add your Phase Plot here)
+<p align="center">
+  <img src="Gain_plot.png" width="800">
+</p>
 
----
+
+## Phase Response
+
+The phase response of the two-stage CMOS operational amplifier obtained from AC analysis. This plot illustrates the phase shift of the amplifier as a function of frequency and is used to analyze the stability and dynamic behavior of the amplifier.
+
+<p align="center">
+  <img src="Phase_plot.png" width="800">
+</p>
 
 # Transient Analysis
 
